@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshMart | Grocery Store</title>
+
+  <!-- Remix Icon -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      
+      <!-- Logo -->
+      <a href="#" class="nav__logo">
+        <i class="ri-shopping-basket-2-line"></i>
+        FreshMart
+      </a>
+
+      <!-- Navigation Menu -->
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="#categories" class="nav__link">Categories</a></li>
+          <li class="nav__item"><a href="#products" class="nav__link">Products</a></li>
+          <li class="nav__item"><a href="#deals" class="nav__link">Deals</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Icons -->
+      <div class="nav__icons">
+        <i class="ri-search-line"></i>
+        <i class="ri-shopping-cart-line"></i>
+        <i class="ri-menu-line nav__toggle" id="nav-toggle"></i>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+
+    <!-- Home Section -->
+    <!-- Home Section -->
+<section class="home section" id="home">
+  <div class="home__container container">
+    
+    <div class="home__content">
+      <span class="home__subtitle">Fresh & Organic</span>
+      <h1 class="home__title">
+        Your Daily Groceries <br />
+        Delivered Fresh
+      </h1>
+      <p class="home__description">
+        Shop fresh fruits, vegetables, and everyday essentials at affordable
+        prices — delivered straight to your doorstep.
+      </p>
+
+      <div class="home__buttons">
+        <a href="#products" class="button button--primary">
+          Shop Now
+        </a>
+        <a href="#categories" class="button button--outline">
+          Explore Categories
+        </a>
+      </div>
+    </div>
+
+    <div class="home__image">
+      <img src="assets/images/hero-grocery.png" alt="Fresh groceries" />
+    </div>
+
+  </div>
+</section>
+
+
+   <!-- Categories Section -->
+<section class="categories section" id="categories">
+  <div class="container">
+
+    <div class="section__header">
+      <h2 class="section__title">Shop by Categories</h2>
+      <p class="section__subtitle">
+        Find fresh and quality products across all categories
+      </p>
+    </div>
+
+    <div class="categories__container">
+      
+      <div class="category__card">
+        <img src="assets/images/category-fruits.png" alt="Fruits" />
+        <h3>Fruits</h3>
+      </div>
+
+      <div class="category__card">
+        <img src="assets/images/category-vegetables.png" alt="Vegetables" />
+        <h3>Vegetables</h3>
+      </div>
+
+      <div class="category__card">
+        <img src="assets/images/category-dairy.png" alt="Dairy Products" />
+        <h3>Dairy</h3>
+      </div>
+
+      <div class="category__card">
+        <img src="assets/images/category-meat.png" alt="Meat & Fish" />
+        <h3>Meat & Fish</h3>
+      </div>
+
+      <div class="category__card">
+        <img src="assets/images/category-bakery.png" alt="Bakery" />
+        <h3>Bakery</h3>
+      </div>
+
+      <div class="category__card">
+        <img src="assets/images/category-beverages.png" alt="Beverages" />
+        <h3>Beverages</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+   <!-- Products Section -->
+<section class="products section" id="products">
+  <div class="container">
+
+    <div class="section__header">
+      <h2 class="section__title">Popular Products</h2>
+      <p class="section__subtitle">
+        Fresh picks loved by our customers
+      </p>
+    </div>
+
+    <div class="products__container">
+
+      <!-- Product Card -->
+      <div class="product__card">
+        <div class="product__image">
+          <img src="assets/images/product-apple.png" alt="Fresh Apples" />
+        </div>
+
+        <div class="product__content">
+          <h3 class="product__title">Fresh Apples</h3>
+
+          <div class="product__rating">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-half-line"></i>
+          </div>
+
+          <div class="product__price">
+            <span class="product__price-current">$3.99</span>
+            <span class="product__price-old">$4.99</span>
+          </div>
+
+          <button class="product__button">
+            <i class="ri-shopping-cart-line"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Duplicate Product Cards -->
+      <div class="product__card">
+        <div class="product__image">
+          <img src="assets/images/product-banana.png" alt="Bananas" />
+        </div>
+
+        <div class="product__content">
+          <h3 class="product__title">Organic Bananas</h3>
+
+          <div class="product__rating">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-line"></i>
+          </div>
+
+          <div class="product__price">
+            <span class="product__price-current">$2.49</span>
+          </div>
+
+          <button class="product__button">
+            <i class="ri-shopping-cart-line"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="product__card">
+        <div class="product__image">
+          <img src="assets/images/product-milk.png" alt="Milk" />
+        </div>
+
+        <div class="product__content">
+          <h3 class="product__title">Fresh Milk</h3>
+
+          <div class="product__rating">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+
+          <div class="product__price">
+            <span class="product__price-current">$1.99</span>
+          </div>
+
+          <button class="product__button">
+            <i class="ri-shopping-cart-line"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="product__card">
+        <div class="product__image">
+          <img src="assets/images/product-bread.png" alt="Bread" />
+        </div>
+
+        <div class="product__content">
+          <h3 class="product__title">Whole Wheat Bread</h3>
+
+          <div class="product__rating">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-line"></i>
+            <i class="ri-star-line"></i>
+          </div>
+
+          <div class="product__price">
+            <span class="product__price-current">$2.79</span>
+          </div>
+
+          <button class="product__button">
+            <i class="ri-shopping-cart-line"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Deals Section -->
+   <!-- Deals Section -->
+<section class="deals section" id="deals">
+  <div class="container">
+
+    <div class="deals__container">
+
+      <!-- Deal Content -->
+      <div class="deals__content">
+        <span class="deals__tag">Limited Offer</span>
+        <h2 class="deals__title">
+          Fresh Vegetables <br />
+          Up to 30% Off
+        </h2>
+        <p class="deals__description">
+          Enjoy farm-fresh vegetables at unbeatable prices. Hurry up before
+          the offer ends.
+        </p>
+
+        <div class="deals__timer">
+          <div class="timer__box">
+            <span>02</span>
+            <small>Days</small>
+          </div>
+          <div class="timer__box">
+            <span>12</span>
+            <small>Hours</small>
+          </div>
+          <div class="timer__box">
+            <span>45</span>
+            <small>Minutes</small>
+          </div>
+        </div>
+
+        <a href="#products" class="button button--primary">
+          Shop Deals
+        </a>
+      </div>
+
+      <!-- Deal Image -->
+      <div class="deals__image">
+        <img src="assets/images/deal-vegetables.png" alt="Vegetable Deals" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Contact Section -->
+   <!-- Contact Section -->
+<section class="contact section" id="contact">
+  <div class="container">
+
+    <div class="contact__container">
+
+      <!-- Contact Info -->
+      <div class="contact__info">
+        <h2 class="contact__title">Stay Connected With Us</h2>
+        <p class="contact__description">
+          Subscribe to our newsletter for fresh deals, updates, and healthy
+          grocery tips delivered straight to your inbox.
+        </p>
+
+        <div class="contact__details">
+          <p>
+            <i class="ri-map-pin-line"></i>
+            13 Hope Street, Lagos City
+          </p>
+          <p>
+            <i class="ri-phone-line"></i>
+            +234 705 123 4425
+          </p>
+          <p>
+            <i class="ri-mail-line"></i>
+            support@freshmart.com
+          </p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact__form">
+        <form>
+          <div class="form__group">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              required
+            />
+            <button type="submit" class="button button--primary">
+              Subscribe
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer__container container">
+
+    <!-- Footer Brand -->
+    <div class="footer__content">
+      <a href="#" class="footer__logo">
+        <i class="ri-shopping-basket-2-line"></i>
+        FreshMart
+      </a>
+      <p class="footer__description">
+        Fresh and healthy groceries delivered to your doorstep with care and
+        quality guaranteed.
+      </p>
+
+      <div class="footer__social">
+        <a href="#"><i class="ri-facebook-fill"></i></a>
+        <a href="#"><i class="ri-instagram-line"></i></a>
+        <a href="#"><i class="ri-twitter-x-line"></i></a>
+        <a href="#"><i class="ri-linkedin-line"></i></a>
+      </div>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="footer__links">
+      <h3 class="footer__title">Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#deals">Deals</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__links">
+      <h3 class="footer__title">Support</h3>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__links">
+      <h3 class="footer__title">Contact</h3>
+      <ul>
+        <li><i class="ri-map-pin-line"></i> Lagos City</li>
+        <li><i class="ri-phone-line"></i> +1 234 705 123 4425</li>
+        <li><i class="ri-mail-line"></i> support@freshmart.com</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer__bottom">
+    <p>&copy; 2026 FreshMart. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- ScrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+
+
+  <!-- ScrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
